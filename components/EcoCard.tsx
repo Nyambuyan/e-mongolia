@@ -33,12 +33,12 @@ export default function EcoCard() {
         <div className="flex flex-row gap-4 items-center px-5 sm:px-0 md:px-5">
           <div className="relative bg-linear-[135deg,white_0%,#296AED_28%,#9AD1FF_50%,#9ECFFF_73%,white] min-w-[120px] h-[120px] rounded-xl">
             <div className="absolute top-[5px] left-[5px] rounded-xl overflow-hidden w-[110px] h-[110px] inline-flex justify-center">
-              <img alt="Нүүр зураг" width="110" height="110" decoding="async" data-nimg="1" src="./me.png" className="object-cover"></img>
+              <img alt="Нүүр зураг" width="110" height="110" decoding="async" data-nimg="1" src="./proo.png" className="object-cover"></img>
             </div>
             <img alt="Нүүр зураг" loading="lazy" width="32" height="32" decoding="async" data-nimg="1" src="https://cache.e-mongolia.mn/files/portal-v5/images/profile/soyombo.svg" className="absolute bottom-0 right-0 rounded-xl color: transparent; object-fit: cover;"></img>
           </div><div className="flex-grow pt-10 flex justify-between">
             <div className="flex flex-col gap-2">
-              <p className=" text-[#3667AA] font-bold">Улам-Өрнөх Бямбацэрэн</p>
+              <p className=" text-[#3667AA] font-bold text-[20px]">Ням-Осор Нямбуян</p>
               <p className="text-[13px] font-bold">615718393215@e-mongolia.mn</p></div><a href="/profile/settings">
               <button className="overflow-hidden whitespace-nowrap rounded-full cursor-pointer gap-2 transition-all duration-300 ease-in-out disabled:cursor-not-allowed bg-primary text-white hover:bg-primary/92 focus:bg-primary-dark-1 active:bg-primary-dark-1 disabled:bg-slate-200 disabled:text-slate-400 p-[9px] h-9! w-9! inline-flex items-center justify-center lg:px-[14px]! lg:w-min! sub-semibold bg-[#377AE5]">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" color="currentColor" className="" stroke-width="1.5" stroke="currentColor">

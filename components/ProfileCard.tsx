@@ -17,9 +17,9 @@ export default function ProfileCard() {
       {/* Info */}
       <div className="flex-1">
         <p className="font-bold text-sm leading-snug mb-1" style={{ color: "#818cf8" }}>
-          Улам-Өрнөх
+          Ням-Осор
           <br />
-          Бямбацэрэн
+          Нямбуян
         </p>
         <p className="text-xs" style={{ color: "#64748b" }}>
           615718393215@e-mongolia.mn

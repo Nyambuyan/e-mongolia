@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "eMongolia - Профайл",
+  title: "E-Mongolia",
   description: "eMongolia цахим үйлчилгээ",
+  icons: {
+    icon: "/sda.png",
+  }
 };
 
 export default function RootLayout({

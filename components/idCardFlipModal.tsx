@@ -32,15 +32,15 @@ export default function IDCardFlip() {
 
                                 {/* Text overlays */}
                                 <div className="absolute top-[58px] left-[104px] z-10 text-black">
-                                    Боржигон Шар Дугар
+                                    Хиад Боржигин
                                 </div>
 
                                 <div className="absolute top-[87px] left-[104px] z-10 text-black">
-                                    Улам-Өрнөх
+                                    Ням-Осор
                                 </div>
 
                                 <div className="absolute top-[114px] left-[104px] z-10 text-black">
-                                    БЯМБАЦЭРЭН
+                                    НЯМБУЯН
                                 </div>
 
                                 <div className="absolute top-[143px] left-[104px] z-10 text-black">
@@ -48,7 +48,7 @@ export default function IDCardFlip() {
                                 </div>
 
                                 <div className="absolute top-[173px] left-[104px] z-10 text-black">
-                                    2004/07/14
+                                    2004/08/20
                                 </div>
 
                                 <div className="absolute top-[194px] left-[104px] z-10 text-black">
@@ -57,7 +57,7 @@ export default function IDCardFlip() {
 
                                 {/* Photo */}
                                 <img
-                                    src="/me.png"
+                                    src="/proo.png"
                                     alt="Зураг"
                                     className="absolute top-[70px] left-[5px] w-[90px] h-[125px] z-10 object-cover"
                                 />

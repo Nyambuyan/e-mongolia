@@ -15,8 +15,8 @@ export default function PassportCard() {
     />
 
     {/* Text fields */}
-    <div className="absolute z-10 text-black top-[69px] left-[105px]">ULAM-URNUKH</div>
-    <div className="absolute z-10 text-black top-[94px] left-[105px]">BYAMBATSEREN</div>
+    <div className="absolute z-10 text-black top-[69px] left-[105px]">NYAM-OSOR</div>
+    <div className="absolute z-10 text-black top-[94px] left-[105px]">NYAMBUYAN</div>
     <div className="absolute z-10 text-black top-[116px] left-[105px]">MONGOLIA</div>
     <div className="absolute z-10 text-black top-[140px] left-[105px]">KV04271414</div>
     <div className="absolute z-10 text-black top-[163px] left-[105px]">01 MAY 2025</div>
@@ -25,14 +25,14 @@ export default function PassportCard() {
 
     {/* Profile image */}
     <img
-      src="/mee.png"
+      src="/pro.png"
       alt="Зураг"
       width={90}
       height={125}
       className="absolute z-10 top-[46px] left-[7px] object-cover"
     />
 
-    <div className="absolute z-10 text-black top-[116px] left-[210px]">14/07/2004</div>
+    <div className="absolute z-10 text-black top-[116px] left-[210px]">20/08/2004</div>
     <div className="absolute z-10 text-black top-[138px] left-[210px]">M</div>
     <div className="absolute z-10 text-black top-[162px] left-[210px]">
       General Authority for

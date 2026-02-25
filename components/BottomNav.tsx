@@ -15,7 +15,7 @@ export default function BottomNav() {
 
   return (
     <nav
-      className="fixed bottom-0 w-full max-w-[425px] border-t flex justify-around py-2 pb-3"
+      className="fixed bottom-0 w-full max-w-[425px] border-t flex justify-around py-2 pb-3 z-100"
       style={{ background: "#12122a", borderColor: "#222240" }}
     >
       {navItems.map((item) => {
